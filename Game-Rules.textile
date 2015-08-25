@@ -1,5 +1,3 @@
-Welcome to the shooting-star wiki!
-
 we aim to create an insane shooting game!
 
 Game rules are as follows:
