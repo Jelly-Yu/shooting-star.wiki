@@ -1,0 +1,22 @@
+Welcome to the shooting-star wiki!
+
+we aim to create an insane shooting game!
+
+Game rules are as follows:
+<br/>
+health:
+<br/>
+Player-100<br/>
+enemy-100<br/>
+boss-200<br/>
+
+power ups
+<br/>
+static: be static, appear when player's health < 30 and disappear after a while(15s). Total number won't exceed in 5.
+<br/>
+random: randomly move around. disappear after going out of screen
+<br/>
+
+trigger
+<br/>
+power ups : collide with player's bullet or player.
